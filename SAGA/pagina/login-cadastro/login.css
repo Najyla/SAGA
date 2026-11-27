@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(img-logcas/fundologin.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.login {
+    background-color: black;
+    padding: 30px;
+    border-radius: 12px;
+    width: 320px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+p {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #1d2049;
+    border-radius: 6px;
+    background-color: #01051c;
+    color: #fff;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(to bottom, #9333ea, #6d28d9, #1d4ed8);
+    box-shadow: 0 0 12px rgba(124, 58, 237, 0.4);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(to bottom, #a866f7 0%, #6d28d9 45%, #2563eb 100%);
+}
